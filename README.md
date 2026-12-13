@@ -52,7 +52,9 @@ To modify the website itself in a local development environment, for
 
 #### Installation
 
-1. Install the [Node.js runtime.](https://nodejs.org/en/download)
+1. Install the [Node.js runtime](https://nodejs.org/en/download) version in
+   `.nvmrc`. With nvm, run
+   `nvm install` and `nvm use` from the repository root.
 2. Clone the repo
 
    ```sh
@@ -86,6 +88,16 @@ Run a spell check:
 ```
 npm run spellcheck
 ```
+
+#### Dependency updates
+
+Dependabot checks npm dependencies weekly. After updating dependencies and the
+lockfile, run `npm run check:dependencies` to build the site, check generated
+standards and API examples, and audit the dependency tree. The audit fails when
+known vulnerabilities are reported. The same check runs on pull requests.
+The npm overrides in `package.json` temporarily patch vulnerable transitive
+dependencies; review and remove them when their parent packages support
+patched versions.
 
 Any words that do not appear in the default dictionaries can be added to the [projects dictionaries defined here.](/dictionaries)
 

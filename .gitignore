@@ -22,3 +22,4 @@ yarn-error.log*
 # IDE
 .project
 static/assets/api-standards.json
+triage-report/*
