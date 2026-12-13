@@ -28,7 +28,7 @@
     "@mdx-js/react": "^3.1.0",
     "cheerio": "^1.0.0",
     "clsx": "^2.1.1",
-    "node-html-parser": "^6.1.13",
+    "node-html-parser": "^9.0.16",
     "prism-react-renderer": "^2.4.0",
     "raw-loader": "^4.0.2",
     "react": "^18.3.1",
