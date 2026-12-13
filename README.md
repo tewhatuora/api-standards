@@ -53,7 +53,7 @@ To modify the website itself in a local development environment, for
 #### Installation
 
 1. Install the [Node.js runtime](https://nodejs.org/en/download) version in
-   `.nvmrc` (Node.js 26 LTS, including npm 11.21.3). With nvm, run
+   `.nvmrc`. With nvm, run
    `nvm install` and `nvm use` from the repository root.
 2. Clone the repo
 
