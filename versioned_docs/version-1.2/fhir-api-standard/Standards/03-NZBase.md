@@ -28,11 +28,11 @@ As well getting better interoperability with other NZ health applications, FHIR 
 
 #### Examples
 
-The following examples taken from the *rheumatic fever* support in the Health NZ Shared Care FHIR API demonstrate how a FHIR API can build on NZ Base definitions:
+The following examples taken from the Health NZ *Rheumatic Fever* FHIR Implementation Guide demonstrate how a FHIR API can build on NZ Base definitions:
 
-- Profile of [NzCondition](https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/StructureDefinition-nz-sharedcare-rheumaticfever-condition.html) -- lets a FHIR `Condition` support special extra RF diagnostic attributes.
-- Profile of [NzMedicationRequest](https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/StructureDefinition-nz-sharedcare-rheumaticfever-medicationrequest.html) -- extends a `FHIR MedicationRequest` with an extension to capture frequency of medication appointments.
-- Profile of [NzPatient](https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/StructureDefinition-nz-sharedcare-rheumaticfever-patient.html) -- derives NzPatient to also capture patient attributes needed for management of rheumatic fever in NZ.
+- Profile of [NzCondition](https://fhir-ig.digital.health.nz/rheumatic-fever/StructureDefinition-nz-rheumaticfever-condition.html) -- lets a FHIR `Condition` support special extra RF diagnostic attributes.
+- Profile of [NzMedicationRequest](https://fhir-ig.digital.health.nz/rheumatic-fever/StructureDefinition-nz-rheumaticfever-medicationrequest.html) -- extends a `FHIR MedicationRequest` with an extension to capture frequency of medication appointments.
+- Profile of [NzPatient](https://fhir-ig.digital.health.nz/rheumatic-fever/StructureDefinition-nz-rheumaticfever-patient.html) -- derives NzPatient to also capture patient attributes needed for management of rheumatic fever in NZ.
 
 #### How to derive from NZ Base in SUSHI/FSH Implementation Guide publishing
 
