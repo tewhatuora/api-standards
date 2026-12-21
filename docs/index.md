@@ -18,7 +18,7 @@ Please see the [list of approved HISO standards](https://www.tewhatuora.govt.nz/
 
 ## Introduction
 
-The standards and guidelines are split into the following 3 parts:
+The standards and guidelines are split into the following 5 parts:
 
 [**Part A: API Concepts and Management**](/api-concepts)
 
